@@ -53,6 +53,8 @@ export class ModelStore {
   main_employee: ModelCustomers;
   @Prop({ default: false })
   is_deleted: boolean;
+    @Prop({ default: false })
+  view_country: boolean;
   @Prop({ default: null })
   deleted_at: string;
 }

@@ -104,6 +104,10 @@ __decorate([
     __metadata("design:type", Boolean)
 ], ModelStore.prototype, "is_deleted", void 0);
 __decorate([
+    (0, mongoose_1.Prop)({ default: false }),
+    __metadata("design:type", Boolean)
+], ModelStore.prototype, "view_country", void 0);
+__decorate([
     (0, mongoose_1.Prop)({ default: null }),
     __metadata("design:type", String)
 ], ModelStore.prototype, "deleted_at", void 0);
