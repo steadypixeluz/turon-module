@@ -19,14 +19,20 @@ export class ModelServicesCompany {
   company_email: string;
   @Prop()
   company_phone: string;
+
+  @Prop({ type: Object })
+  about: Lang;
   @Prop({
     type: "string",
     enum: CustomerCompanyStatus,
     default: CustomerCompanyStatus.new,
   })
-  @Prop({ type: Object })
-  about: Lang;
   status: string;
+  @Prop({
+    type: [{ type: Number, enum: [1, 2, 3] }],
+    default: [1],
+  })
+  type: number[];
   @Prop({ type: [mongoose.Schema.Types.ObjectId], ref: "Customer" })
   customers: [ModelCustomers];
   @Prop()

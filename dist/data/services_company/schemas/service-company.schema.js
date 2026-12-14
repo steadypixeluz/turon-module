@@ -45,14 +45,24 @@ __decorate([
     __metadata("design:type", String)
 ], ModelServicesCompany.prototype, "company_phone", void 0);
 __decorate([
+    (0, mongoose_1.Prop)({ type: Object }),
+    __metadata("design:type", Object)
+], ModelServicesCompany.prototype, "about", void 0);
+__decorate([
     (0, mongoose_1.Prop)({
         type: "string",
         enum: customer_status_enums_1.CustomerCompanyStatus,
         default: customer_status_enums_1.CustomerCompanyStatus.new,
     }),
-    (0, mongoose_1.Prop)({ type: Object }),
-    __metadata("design:type", Object)
-], ModelServicesCompany.prototype, "about", void 0);
+    __metadata("design:type", String)
+], ModelServicesCompany.prototype, "status", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({
+        type: [{ type: Number, enum: [1, 2, 3] }],
+        default: [1],
+    }),
+    __metadata("design:type", Array)
+], ModelServicesCompany.prototype, "type", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ type: [mongoose_2.default.Schema.Types.ObjectId], ref: "Customer" }),
     __metadata("design:type", Array)
