@@ -396,3 +396,7 @@ export {
 export {
   ModelCountryCollection,ModelCountryCollectionSchema
 } from './country-collection'
+
+export {
+  ModelServicesCompany,ModelServicesCompanySchema
+} from './services_company'

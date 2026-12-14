@@ -1,0 +1,1 @@
+export {ModelServicesCompany,ModelServicesCompanySchema} from './schemas/service-company.schema'

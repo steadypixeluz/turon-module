@@ -1,0 +1,45 @@
+import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
+import mongoose from "mongoose";
+import { CustomerCompanyStatus } from "../../../enums/customer-status.enums";
+import { ModelCountry } from "../../../data/country/schemas/country.schema";
+import { ModelCustomers } from "../../../data/customer";
+import { Lang } from "../../../data/interfaces";
+
+@Schema({ collection: "services-company", timestamps: true })
+export class ModelServicesCompany {
+  @Prop()
+  company_name: string;
+  @Prop({ unique: true })
+  company_inn: string;
+  @Prop()
+  company_address: string;
+  @Prop({ type: mongoose.Types.ObjectId, ref: "Country" })
+  company_country: ModelCountry;
+  @Prop()
+  company_email: string;
+  @Prop()
+  company_phone: string;
+  @Prop({
+    type: "string",
+    enum: CustomerCompanyStatus,
+    default: CustomerCompanyStatus.new,
+  })
+  @Prop({ type: Object })
+  about: Lang;
+  status: string;
+  @Prop({ type: [mongoose.Schema.Types.ObjectId], ref: "Customer" })
+  customers: [ModelCustomers];
+  @Prop()
+  web_site: string;
+  @Prop()
+  logo: string;
+  @Prop({ default: false })
+  is_deleted: boolean;
+  @Prop({ default: null })
+  deleted_at: string;
+  @Prop({ type: Date, default: null })
+  update_date: Date;
+}
+
+export const ModelServicesCompanySchema =
+  SchemaFactory.createForClass(ModelServicesCompany);
