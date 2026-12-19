@@ -4,6 +4,7 @@ import { CustomerCompanyStatus } from "../../../enums/customer-status.enums";
 import { ModelCountry } from "../../../data/country/schemas/country.schema";
 import { ModelCustomers } from "../../../data/customer";
 import { Lang } from "../../../data/interfaces";
+import { ModelServices } from "../../../data/services/schemas/services.schema";
 
 @Schema({ collection: "services-company", timestamps: true })
 export class ModelServicesCompany {
@@ -35,6 +36,8 @@ export class ModelServicesCompany {
   type: number[];
   @Prop({ type: [mongoose.Schema.Types.ObjectId], ref: "Customer" })
   customers: [ModelCustomers];
+  @Prop({ type: [mongoose.Schema.Types.ObjectId], ref: "services" })
+  services: [ModelServices];
   @Prop()
   web_site: string;
   @Prop()

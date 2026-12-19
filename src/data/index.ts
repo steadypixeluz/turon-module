@@ -400,3 +400,11 @@ export {
 export {
   ModelServicesCompany,ModelServicesCompanySchema
 } from './services_company'
+
+export {
+  ModelServicesFeature,ModelServicesFeatureSchema
+} from "./feature"
+
+export {
+  ModelServices,ModelServicesSchema
+} from "./services"

@@ -359,5 +359,7 @@ export {
   ModelComplaintSchema,
   ModelCancelPayments,
   ModelCancelPaymentsSchema,
-   ModelServicesCompany,ModelServicesCompanySchema
+   ModelServicesCompany,ModelServicesCompanySchema,
+  ModelServicesFeature,ModelServicesFeatureSchema,
+ModelServices,ModelServicesSchema
 } from "./data";

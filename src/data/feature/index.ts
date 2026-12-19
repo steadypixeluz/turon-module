@@ -1,0 +1,1 @@
+export {ModelServicesFeature,ModelServicesFeatureSchema} from './schemas/services-feature.schema'
