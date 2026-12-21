@@ -31,6 +31,8 @@ export class ModelServices {
   parent_service: ModelServices;
   @Prop({ default: false })
   is_main: boolean;
+    @Prop({ default: false })
+  product_view: boolean;
   @Prop({ default: false })
   is_deleted: boolean;
 }

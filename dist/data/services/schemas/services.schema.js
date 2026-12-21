@@ -69,6 +69,10 @@ __decorate([
 __decorate([
     (0, mongoose_1.Prop)({ default: false }),
     __metadata("design:type", Boolean)
+], ModelServices.prototype, "product_view", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ default: false }),
+    __metadata("design:type", Boolean)
 ], ModelServices.prototype, "is_deleted", void 0);
 exports.ModelServices = ModelServices = __decorate([
     (0, mongoose_1.Schema)({ collection: 'services', timestamps: true })
