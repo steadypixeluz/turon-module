@@ -117,6 +117,18 @@ __decorate([
     __metadata("design:type", Number)
 ], ModelProductInfo.prototype, "views", void 0);
 __decorate([
+    (0, mongoose_1.Prop)({ type: [Object], default: [] }),
+    __metadata("design:type", Array)
+], ModelProductInfo.prototype, "package_contents", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: Object }),
+    __metadata("design:type", Object)
+], ModelProductInfo.prototype, "warranty_content", void 0);
+__decorate([
+    (0, mongoose_1.Prop)({ type: Object }),
+    __metadata("design:type", Object)
+], ModelProductInfo.prototype, "supplier_content", void 0);
+__decorate([
     (0, mongoose_1.Prop)({ type: Array, default: [] }),
     __metadata("design:type", Array)
 ], ModelProductInfo.prototype, "images", void 0);

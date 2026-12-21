@@ -58,6 +58,12 @@ export class ModelProductInfo {
   position: number;
   @Prop({ default: 0 })
   views: number;
+  @Prop({ type: [Object], default: [] })
+  package_contents: Lang[];
+  @Prop({ type: Object })
+  warranty_content: Lang; // Kafolat / reklamatsiya
+  @Prop({ type: Object })
+  supplier_content: Lang; // Yetkazib beruvchi
   @Prop({ type: Array, default: [] })
   images: string[];
   @Prop({ type: mongoose.Schema.Types.ObjectId, ref: "Menu" })
@@ -126,7 +132,7 @@ export class ModelProduct {
   images: string[];
   @Prop()
   price: number;
-    @Prop({ default: false })
+  @Prop({ default: false })
   foreign: boolean;
   @Prop({ type: [ModelPriceTierSchema], default: [] })
   price_tiers: ModelPriceTier[];
@@ -184,7 +190,7 @@ export class ModelSubProduct {
   count: number;
   @Prop({ default: 0 })
   price: number;
-    @Prop({ default: false })
+  @Prop({ default: false })
   foreign: boolean;
   @Prop({ type: mongoose.Schema.Types.ObjectId, ref: "stores" })
   store: ModelStore;

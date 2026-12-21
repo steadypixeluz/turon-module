@@ -408,3 +408,7 @@ export {
 export {
   ModelServices,ModelServicesSchema
 } from "./services"
+
+export {
+  ModelProductDocument,ModelProductDocumentSchema
+} from "./poroduct-documents"

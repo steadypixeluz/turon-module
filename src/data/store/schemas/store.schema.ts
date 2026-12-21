@@ -2,7 +2,7 @@ import { Prop, Schema, SchemaFactory } from "@nestjs/mongoose";
 import mongoose from "mongoose";
 import { ModelCustomerCompany } from "../../customer-company/schemas/customer-company.schema";
 import { ModelCustomers } from "../../customer/schemas/customer.schema";
-import { Lang } from "src/data/interfaces";
+import { Lang } from "../../../data/interfaces";
 
 @Schema({ collection: "stores", timestamps: true })
 export class ModelStore {

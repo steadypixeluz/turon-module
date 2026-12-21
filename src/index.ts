@@ -361,5 +361,6 @@ export {
   ModelCancelPaymentsSchema,
    ModelServicesCompany,ModelServicesCompanySchema,
   ModelServicesFeature,ModelServicesFeatureSchema,
-ModelServices,ModelServicesSchema
+ModelServices,ModelServicesSchema,
+  ModelProductDocument,ModelProductDocumentSchema
 } from "./data";
