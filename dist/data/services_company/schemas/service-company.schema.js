@@ -64,6 +64,10 @@ __decorate([
     __metadata("design:type", Array)
 ], ModelServicesCompany.prototype, "type", void 0);
 __decorate([
+    (0, mongoose_1.Prop)(),
+    __metadata("design:type", String)
+], ModelServicesCompany.prototype, "reason", void 0);
+__decorate([
     (0, mongoose_1.Prop)({ type: [mongoose_2.default.Schema.Types.ObjectId], ref: "Customer" }),
     __metadata("design:type", Array)
 ], ModelServicesCompany.prototype, "customers", void 0);

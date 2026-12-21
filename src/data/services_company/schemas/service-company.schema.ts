@@ -34,6 +34,8 @@ export class ModelServicesCompany {
     default: [1],
   })
   type: number[];
+  @Prop()
+  reason:string
   @Prop({ type: [mongoose.Schema.Types.ObjectId], ref: "Customer" })
   customers: [ModelCustomers];
   @Prop({ type: [mongoose.Schema.Types.ObjectId], ref: "services" })
