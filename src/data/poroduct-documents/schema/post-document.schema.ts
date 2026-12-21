@@ -20,8 +20,6 @@ export class ModelProductDocument {
   @Prop({ type: mongoose.Types.ObjectId, ref: 'product' })
   product: ModelProductInfo;
   @Prop({ default: false })
-  is_main?: boolean;
-  @Prop({ default: false })
   is_deleted: boolean;
 
 }
