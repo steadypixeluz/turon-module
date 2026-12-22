@@ -96,6 +96,10 @@ __decorate([
     __metadata("design:type", String)
 ], ModelAppSetting.prototype, "app_name", void 0);
 __decorate([
+    (0, mongoose_1.Prop)({ type: Object }),
+    __metadata("design:type", Object)
+], ModelAppSetting.prototype, "supplier_content", void 0);
+__decorate([
     (0, mongoose_1.Prop)(),
     __metadata("design:type", String)
 ], ModelAppSetting.prototype, "telegram_group_id", void 0);

@@ -43,12 +43,13 @@ export class ModelAppSetting {
   additional_file2: string;
   @Prop()
   app_name: string;
-
+  @Prop({ type: Object })
+  supplier_content: Lang; // Yetkazib beruvchi
   @Prop()
   telegram_group_id: string;
 
   @Prop({ default: true })
   test_mode: boolean;
 }
-export const ModelAppSettingSchema = SchemaFactory.createForClass(ModelAppSetting);
-
+export const ModelAppSettingSchema =
+  SchemaFactory.createForClass(ModelAppSetting);

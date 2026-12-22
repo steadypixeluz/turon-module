@@ -62,8 +62,7 @@ export class ModelProductInfo {
   package_contents: Lang[];
   @Prop({ type: Object })
   warranty_content: Lang; // Kafolat / reklamatsiya
-  @Prop({ type: Object })
-  supplier_content: Lang; // Yetkazib beruvchi
+
   @Prop({ type: Array, default: [] })
   images: string[];
   @Prop({ type: mongoose.Schema.Types.ObjectId, ref: "Menu" })
