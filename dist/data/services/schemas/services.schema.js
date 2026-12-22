@@ -37,6 +37,10 @@ __decorate([
 __decorate([
     (0, mongoose_1.Prop)(),
     __metadata("design:type", String)
+], ModelServices.prototype, "icon", void 0);
+__decorate([
+    (0, mongoose_1.Prop)(),
+    __metadata("design:type", String)
 ], ModelServices.prototype, "icon_image", void 0);
 __decorate([
     (0, mongoose_1.Prop)({ unique: true }),
@@ -58,7 +62,7 @@ __decorate([
 __decorate([
     (0, mongoose_1.Prop)({
         type: mongoose_2.default.Schema.Types.ObjectId,
-        ref: 'service',
+        ref: "service",
     }),
     __metadata("design:type", ModelServices)
 ], ModelServices.prototype, "parent_service", void 0);
@@ -75,6 +79,6 @@ __decorate([
     __metadata("design:type", Boolean)
 ], ModelServices.prototype, "is_deleted", void 0);
 exports.ModelServices = ModelServices = __decorate([
-    (0, mongoose_1.Schema)({ collection: 'services', timestamps: true })
+    (0, mongoose_1.Schema)({ collection: "services", timestamps: true })
 ], ModelServices);
 exports.ModelServicesSchema = mongoose_1.SchemaFactory.createForClass(ModelServices);
