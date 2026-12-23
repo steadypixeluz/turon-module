@@ -402,6 +402,15 @@ export {
 } from './services_company'
 
 export {
+  ModelServiceCompanyCertificate,
+  ModelServiceCompanyCertificateSchema,
+} from "./service-company-certificate";
+export {
+  ModelServiceCompanyImage,
+  ModelServiceCompanyImageSchema,
+} from "./service-company-image";
+
+export {
   ModelServicesFeature,ModelServicesFeatureSchema
 } from "./feature"
 
