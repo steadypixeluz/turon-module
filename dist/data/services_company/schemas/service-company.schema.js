@@ -21,6 +21,10 @@ let ModelServicesCompany = class ModelServicesCompany {
 };
 exports.ModelServicesCompany = ModelServicesCompany;
 __decorate([
+    (0, mongoose_1.Prop)({ unique: true }),
+    __metadata("design:type", Number)
+], ModelServicesCompany.prototype, "uid", void 0);
+__decorate([
     (0, mongoose_1.Prop)(),
     __metadata("design:type", String)
 ], ModelServicesCompany.prototype, "company_name", void 0);

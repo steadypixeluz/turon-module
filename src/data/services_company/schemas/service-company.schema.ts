@@ -8,6 +8,8 @@ import { ModelServices } from "../../../data/services/schemas/services.schema";
 
 @Schema({ collection: "services-company", timestamps: true })
 export class ModelServicesCompany {
+  @Prop({ unique: true })
+  uid: number;
   @Prop()
   company_name: string;
   @Prop({ unique: true })
