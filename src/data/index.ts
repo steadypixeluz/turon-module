@@ -421,3 +421,15 @@ export {
 export {
   ModelProductDocument,ModelProductDocumentSchema
 } from "./poroduct-documents"
+
+export {
+  ModelProductFeature,ModelProductFeatureSchema
+} from "./product-feature"
+
+export {
+  ModelMenuProductFeature,ModelMenuProductFeatureSchema
+} from "./menu-product-feature"
+
+export {
+  ModelProductFeatureSelect,ModelProductFeatureSelectSchema
+} from "./product-feature-select"

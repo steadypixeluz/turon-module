@@ -364,5 +364,8 @@ export {
 ModelServices,ModelServicesSchema,
   ModelProductDocument,ModelProductDocumentSchema,
   ModelServiceCompanyCertificate,ModelServiceCompanyCertificateSchema,
-  ModelServiceCompanyImage,ModelServiceCompanyImageSchema
+  ModelServiceCompanyImage,ModelServiceCompanyImageSchema,
+  ModelProductFeature,ModelProductFeatureSchema,
+  ModelMenuProductFeature,ModelMenuProductFeatureSchema,
+  ModelProductFeatureSelect,ModelProductFeatureSelectSchema
 } from "./data";
